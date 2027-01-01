@@ -32,6 +32,10 @@ Kullanıcıların üye olabildiği, giriş yapabildiği, kitap kataloğunda aram
 | :---: | :---: | :---: | :---: |
 | <img width="1108" height="740" alt="Ana Menü Kitap Alma Geçmişim" src="https://github.com/user-attachments/assets/88bedde3-dc78-4fce-8526-f8eb6a996f33" />| <img width="1107" height="738" alt="Ana Menü Kitap Alma Geçmişim 2" src="https://github.com/user-attachments/assets/1df40156-10a4-4757-b703-85c92f471039" />| <img width="1112" height="738" alt="Kitap İade Etme" src="https://github.com/user-attachments/assets/a852eadf-9200-4e23-af1f-16818447bafe" />| <img width="1111" height="742" alt="Kitap İade Edildi" src="https://github.com/user-attachments/assets/9506545b-87be-4958-9c05-bb8354d69762" />|
 
+| Admin Paneli |
+| :---: |
+| <img width="1110" height="742" alt="Yönetici Paneli" src="https://github.com/user-attachments/assets/7d490473-ab0c-4782-bc74-5927e68ecd71" />|
+
 ## Kullanım Akışı
 
 1. **Kayıt Ol:** Giriş ekranındaki **Üye Ol** butonuna tıkla, bilgilerini gir ve **Kayıt Ol** ile üyeliğini oluştur.
@@ -39,11 +43,3 @@ Kullanıcıların üye olabildiği, giriş yapabildiği, kitap kataloğunda aram
 3. **Kitap Ara ve Ödünç Al:** **Kitaplar** sekmesinde arama yap veya listeden bir kitap seçip **Kitap Ödünç Al** butonuna tıkla; onay penceresinde **Yes** seçeneğini seç.
 4. **İade Et:** **Ödünç Aldığım Kitap** sekmesine geçerek aktif ödünç kaydını gör ve **Kitabı İade Et** ile işlemi tamamla.
 5. **Geçmişi İncele:** **Geçmişim** sekmesinden ödünç alma kayıtlarını kontrol et.
-
-## Kurulum ve Çalıştırma
-
-Bu bölüm projenin kullandığı teknoloji yığınına (ör. Python/Tkinter, C#/WinForms, veritabanı motoru) göre güncellenmelidir:
-
-```bash
-git clone <REPO_URL>
-cd <PROJE_KLASORU>
