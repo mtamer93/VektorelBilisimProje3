@@ -28,9 +28,9 @@ Kullanıcıların üye olabildiği, giriş yapabildiği, kitap kataloğunda aram
 | :---: | :---: | :---: | :---: |
 | <img width="1106" height="740" alt="Ana Menü Kitaplar Listesi" src="https://github.com/user-attachments/assets/8fefdb44-9eb1-49d9-9360-0bcfc8d1b929" />| <img width="1109" height="743" alt="Ana Menü Kitap Seçme" src="https://github.com/user-attachments/assets/74bee707-0c61-4dd0-b009-2d198d785f28" />| <img width="1110" height="737" alt="Ana Menü Ödünç Alınan Kitaplar 1" src="https://github.com/user-attachments/assets/196a2b77-f640-42ed-9c5c-f6a76b2b004d" />| <img width="1107" height="737" alt="Ana Menü Ödünç Alınan Kitaplar 2" src="https://github.com/user-attachments/assets/3d18930a-7ffe-4294-9152-7d31d0b87657" />|
 
-| Geçmişim (Boş) | Geçmişim (Kayıtlı) |
-| :---: | :---: |
-| <img width="1108" height="740" alt="Ana Menü Kitap Alma Geçmişim" src="https://github.com/user-attachments/assets/88bedde3-dc78-4fce-8526-f8eb6a996f33" />| <img width="1107" height="738" alt="Ana Menü Kitap Alma Geçmişim 2" src="https://github.com/user-attachments/assets/1df40156-10a4-4757-b703-85c92f471039" />|
+| Geçmişim (Boş) | Geçmişim (Kayıtlı) | Kitap İade Etme | Kitap İade Edilince |
+| :---: | :---: | :---: | :---: |
+| <img width="1108" height="740" alt="Ana Menü Kitap Alma Geçmişim" src="https://github.com/user-attachments/assets/88bedde3-dc78-4fce-8526-f8eb6a996f33" />| <img width="1107" height="738" alt="Ana Menü Kitap Alma Geçmişim 2" src="https://github.com/user-attachments/assets/1df40156-10a4-4757-b703-85c92f471039" />| <img width="1112" height="738" alt="Kitap İade Etme" src="https://github.com/user-attachments/assets/a852eadf-9200-4e23-af1f-16818447bafe" />| <img width="1111" height="742" alt="Kitap İade Edildi" src="https://github.com/user-attachments/assets/9506545b-87be-4958-9c05-bb8354d69762" />|
 
 ## Kullanım Akışı
 
