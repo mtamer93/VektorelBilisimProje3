@@ -20,8 +20,7 @@ Kullanıcıların üye olabildiği, giriş yapabildiği, kitap kataloğunda aram
 
 | Giriş Ekranı | Giriş Yap | Kayıt Ekranı | Kayıt İşlemi Tamamlandı |
 | :---: | :---: | :---: | :---: |
-| ![Giriş Ekranı](<img width="411" height="390" alt="Giriş Ekranı" src="https://github.com/user-attachments/assets/9c640b0a-33e6-40e2-970f-4109415a99ff" />
-) | ![Giriş Yap](Giriş%20Yap.png) | ![Kayıt Ekranı](Kayıt%20Ekranı.png) | ![Kayıt İşlemi Tamamlandı](Kayıt%20İşlemi%20Tamamlandı.png) |
+| (<img width="411" height="390" alt="Giriş Ekranı" src="https://github.com/user-attachments/assets/9c640b0a-33e6-40e2-970f-4109415a99ff" /> | ![Giriş Yap](Giriş%20Yap.png) | ![Kayıt Ekranı](Kayıt%20Ekranı.png) | ![Kayıt İşlemi Tamamlandı](Kayıt%20İşlemi%20Tamamlandı.png) |
 
 ### Ana Menü ve İşlemler
 
