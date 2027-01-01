@@ -30,7 +30,7 @@ Kullanıcıların üye olabildiği, giriş yapabildiği, kitap kataloğunda aram
 
 | Geçmişim (Boş) | Geçmişim (Kayıtlı) |
 | :---: | :---: |
-| ![Ana Menü Kitap Alma Geçmişim](Ana%20Menü%20Kitap%20Alma%20Geçmişim.png) | ![Ana Menü Kitap Alma Geçmişim 2](Ana%20Menü%20Kitap%20Alma%20Geçmişim%202.png) |
+| <img width="1108" height="740" alt="Ana Menü Kitap Alma Geçmişim" src="https://github.com/user-attachments/assets/88bedde3-dc78-4fce-8526-f8eb6a996f33" />| <img width="1107" height="738" alt="Ana Menü Kitap Alma Geçmişim 2" src="https://github.com/user-attachments/assets/1df40156-10a4-4757-b703-85c92f471039" />|
 
 ## Kullanım Akışı
 
