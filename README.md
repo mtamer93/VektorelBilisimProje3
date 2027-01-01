@@ -26,7 +26,7 @@ Kullanıcıların üye olabildiği, giriş yapabildiği, kitap kataloğunda aram
 
 | Kitaplar Listesi | Kitap Seçme ve Onay | Ödünç Alınan Kitap (Boş) | Ödünç Alınan Kitap (Aktif) |
 | :---: | :---: | :---: | :---: |
-| ![Ana Menü Kitaplar Listesi](Ana%20Menü%20Kitaplar%20Listesi.png) | ![Ana Menü Kitap Seçme](Ana%20Menü%20Kitap%20Seçme.png) | ![Ana Menü Ödünç Alınan Kitaplar 1](Ana%20Menü%20Ödünç%20Alınan%20Kitaplar%201.png) | ![Ana Menü Ödünç Alınan Kitaplar 2](Ana%20Menü%20Ödünç%20Alınan%20Kitaplar%202.png) |
+| <img width="1106" height="740" alt="Ana Menü Kitaplar Listesi" src="https://github.com/user-attachments/assets/8fefdb44-9eb1-49d9-9360-0bcfc8d1b929" />| <img width="1109" height="743" alt="Ana Menü Kitap Seçme" src="https://github.com/user-attachments/assets/74bee707-0c61-4dd0-b009-2d198d785f28" />| <img width="1110" height="737" alt="Ana Menü Ödünç Alınan Kitaplar 1" src="https://github.com/user-attachments/assets/196a2b77-f640-42ed-9c5c-f6a76b2b004d" />| <img width="1107" height="737" alt="Ana Menü Ödünç Alınan Kitaplar 2" src="https://github.com/user-attachments/assets/3d18930a-7ffe-4294-9152-7d31d0b87657" />|
 
 | Geçmişim (Boş) | Geçmişim (Kayıtlı) |
 | :---: | :---: |
